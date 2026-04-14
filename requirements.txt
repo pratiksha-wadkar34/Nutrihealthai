@@ -1,0 +1,7 @@
+streamlit
+numpy
+easyocr
+Pillow
+requests
+opencv-python-headless
+torch
